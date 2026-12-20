@@ -7,59 +7,59 @@
         <div class="mx-auto max-w-7xl px-4 py-2 sm:px-6 lg:px-8">
             <div class="app-surface overflow-hidden p-4 sm:p-6">
                 <p><a class="underline hover:no-underline" href="#privacy-policy">(English version below)</a></p>
-                <x-header2>Datenschutz&shy;erkl&auml;rung</x-header2>
+                <x-header2>Datenschutz­erklärung</x-header2>
                 <h2 class="my-2 text-xl font-semibold">1. Datenschutz auf einen Blick</h2>
                 <h3 class="my-2 text-lg font-semibold">Allgemeine Hinweise</h3>
-                <p>Die folgenden Hinweise geben einen einfachen &Uuml;berblick dar&uuml;ber, was mit Ihren
+                <p>Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren
                     personenbezogenen Daten passiert, wenn Sie diese Website besuchen. Personenbezogene Daten sind
-                    alle Daten, mit denen Sie pers&ouml;nlich identifiziert werden k&ouml;nnen. Ausf&uuml;hrliche
-                    Informationen zum Thema Datenschutz entnehmen Sie unserer unter diesem Text aufgef&uuml;hrten
-                    Datenschutzerkl&auml;rung.</p>
+                    alle Daten, mit denen Sie persönlich identifiziert werden können. Ausführliche
+                    Informationen zum Thema Datenschutz entnehmen Sie unserer unter diesem Text aufgeführten
+                    Datenschutzerklärung.</p>
                 <h3>Datenerfassung auf dieser Website</h3>
-                <h4 class="my-2 text-base font-semibold">Wer ist verantwortlich f&uuml;r die Datenerfassung auf
+                <h4 class="my-2 text-base font-semibold">Wer ist verantwortlich für die Datenerfassung auf
                     dieser Website?</h4>
                 <p>Die Datenverarbeitung auf dieser Website erfolgt durch den Websitebetreiber. Dessen Kontaktdaten
-                    k&ouml;nnen Sie dem Abschnitt &bdquo;Hinweis zur Verantwortlichen Stelle&ldquo; in dieser
-                    Datenschutzerkl&auml;rung entnehmen.</p>
+                    können Sie dem Abschnitt „Hinweis zur Verantwortlichen Stelle“ in dieser
+                    Datenschutzerklärung entnehmen.</p>
                 <h4 class="my-2 text-base font-semibold">Wie erfassen wir Ihre Daten?</h4>
                 <p>Ihre Daten werden zum einen dadurch erhoben, dass Sie uns diese mitteilen. Hierbei kann es sich
-                    z.&nbsp;B. um Daten handeln, die Sie in ein Kontaktformular eingeben.</p>
+                    z. B. um Daten handeln, die Sie in ein Kontaktformular eingeben.</p>
                 <p>Andere Daten werden automatisch oder nach Ihrer Einwilligung beim Besuch der Website durch unsere
-                    IT-Systeme erfasst. Das sind vor allem technische Daten (z.&nbsp;B. Internetbrowser,
+                    IT-Systeme erfasst. Das sind vor allem technische Daten (z. B. Internetbrowser,
                     Betriebssystem oder Uhrzeit des Seitenaufrufs). Die Erfassung dieser Daten erfolgt automatisch,
                     sobald Sie diese Website betreten.</p>
-                <h4 class="my-2 text-base font-semibold">Wof&uuml;r nutzen wir Ihre Daten?</h4>
+                <h4 class="my-2 text-base font-semibold">Wofür nutzen wir Ihre Daten?</h4>
                 <p>Ein Teil der Daten wird erhoben, um eine fehlerfreie Bereitstellung der Website zu
-                    gew&auml;hrleisten. Andere Daten k&ouml;nnen zur Analyse Ihres Nutzerverhaltens verwendet
+                    gewährleisten. Andere Daten können zur Analyse Ihres Nutzerverhaltens verwendet
                     werden.</p>
-                <h4 class="my-2 text-base font-semibold">Welche Rechte haben Sie bez&uuml;glich Ihrer Daten?</h4>
-                <p>Sie haben jederzeit das Recht, unentgeltlich Auskunft &uuml;ber Herkunft, Empf&auml;nger und
-                    Zweck Ihrer gespeicherten personenbezogenen Daten zu erhalten. Sie haben au&szlig;erdem ein
-                    Recht, die Berichtigung oder L&ouml;schung dieser Daten zu verlangen. Wenn Sie eine Einwilligung
-                    zur Datenverarbeitung erteilt haben, k&ouml;nnen Sie diese Einwilligung jederzeit f&uuml;r die
-                    Zukunft widerrufen. Au&szlig;erdem haben Sie das Recht, unter bestimmten Umst&auml;nden die
-                    Einschr&auml;nkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen. Des Weiteren
-                    steht Ihnen ein Beschwerderecht bei der zust&auml;ndigen Aufsichtsbeh&ouml;rde zu.</p>
-                <p>Hierzu sowie zu weiteren Fragen zum Thema Datenschutz k&ouml;nnen Sie sich jederzeit an uns
+                <h4 class="my-2 text-base font-semibold">Welche Rechte haben Sie bezüglich Ihrer Daten?</h4>
+                <p>Sie haben jederzeit das Recht, unentgeltlich Auskunft über Herkunft, Empfänger und
+                    Zweck Ihrer gespeicherten personenbezogenen Daten zu erhalten. Sie haben außerdem ein
+                    Recht, die Berichtigung oder Löschung dieser Daten zu verlangen. Wenn Sie eine Einwilligung
+                    zur Datenverarbeitung erteilt haben, können Sie diese Einwilligung jederzeit für die
+                    Zukunft widerrufen. Außerdem haben Sie das Recht, unter bestimmten Umständen die
+                    Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen. Des Weiteren
+                    steht Ihnen ein Beschwerderecht bei der zuständigen Aufsichtsbehörde zu.</p>
+                <p>Hierzu sowie zu weiteren Fragen zum Thema Datenschutz können Sie sich jederzeit an uns
                     wenden.</p>
                 <h2 class="my-2 text-xl font-semibold">2. Hosting</h2>
                 <p>Wir hosten die Inhalte unserer Website bei folgendem Anbieter:</p>
                 <h3 class="my-2 text-lg font-semibold">Externes Hosting</h3>
                 <p>Diese Website wird extern gehostet. Die personenbezogenen Daten, die auf dieser Website erfasst
                     werden, werden auf den Servern des Hosters / der Hoster gespeichert. Hierbei kann es sich
-                    v.&nbsp;a. um IP-Adressen, Kontaktanfragen, Meta- und Kommunikationsdaten, Vertragsdaten,
-                    Kontaktdaten, Namen, Websitezugriffe und sonstige Daten, die &uuml;ber eine Website generiert
+                    v. a. um IP-Adressen, Kontaktanfragen, Meta- und Kommunikationsdaten, Vertragsdaten,
+                    Kontaktdaten, Namen, Websitezugriffe und sonstige Daten, die über eine Website generiert
                     werden, handeln.</p>
-                <p>Das externe Hosting erfolgt zum Zwecke der Vertragserf&uuml;llung gegen&uuml;ber unseren
+                <p>Das externe Hosting erfolgt zum Zwecke der Vertragserfüllung gegenüber unseren
                     potenziellen und bestehenden Kunden (Art. 6 Abs. 1 lit. b DSGVO) und im Interesse einer
                     sicheren, schnellen und effizienten Bereitstellung unseres Online-Angebots durch einen
                     professionellen Anbieter (Art. 6 Abs. 1 lit. f DSGVO). Sofern eine entsprechende Einwilligung
-                    abgefragt wurde, erfolgt die Verarbeitung ausschlie&szlig;lich auf Grundlage von Art. 6 Abs. 1
-                    lit. a DSGVO und &sect; 25 Abs. 1 TDDDG, soweit die Einwilligung die Speicherung von Cookies
-                    oder den Zugriff auf Informationen im Endger&auml;t des Nutzers (z.&nbsp;B.
+                    abgefragt wurde, erfolgt die Verarbeitung ausschließlich auf Grundlage von Art. 6 Abs. 1
+                    lit. a DSGVO und § 25 Abs. 1 TDDDG, soweit die Einwilligung die Speicherung von Cookies
+                    oder den Zugriff auf Informationen im Endgerät des Nutzers (z. B.
                     Device-Fingerprinting) im Sinne des TDDDG umfasst. Die Einwilligung ist jederzeit widerrufbar.
                 </p>
-                <p>Unser(e) Hoster wird bzw. werden Ihre Daten nur insoweit verarbeiten, wie dies zur Erf&uuml;llung
+                <p>Unser(e) Hoster wird bzw. werden Ihre Daten nur insoweit verarbeiten, wie dies zur Erfüllung
                     seiner Leistungspflichten erforderlich ist und unsere Weisungen in Bezug auf diese Daten
                     befolgen.</p>
                 <p>Wir setzen folgende(n) Hoster ein:</p>
@@ -67,25 +67,25 @@
                     Konsul-Smidt-Str. 90<br />
                     28217 Bremen, Deutschland</p>
                 <h4 class="my-2 text-base font-semibold">Auftragsverarbeitung</h4>
-                <p>Wir haben einen Vertrag &uuml;ber Auftragsverarbeitung (AVV) zur Nutzung des oben genannten
+                <p>Wir haben einen Vertrag über Auftragsverarbeitung (AVV) zur Nutzung des oben genannten
                     Dienstes geschlossen. Hierbei handelt es sich um einen datenschutzrechtlich vorgeschriebenen
-                    Vertrag, der gew&auml;hrleistet, dass dieser die personenbezogenen Daten unserer Websitebesucher
+                    Vertrag, der gewährleistet, dass dieser die personenbezogenen Daten unserer Websitebesucher
                     nur nach unseren Weisungen und unter Einhaltung der DSGVO verarbeitet.</p>
-                <h2 class="my-2 text-xl font-semibold">3. Allgemeine Hinweise und Pflicht&shy;informationen</h2>
+                <h2 class="my-2 text-xl font-semibold">3. Allgemeine Hinweise und Pflicht­informationen</h2>
                 <h3 class="my-2 text-lg font-semibold">Datenschutz</h3>
-                <p>Die Betreiber dieser Seiten nehmen den Schutz Ihrer pers&ouml;nlichen Daten sehr ernst. Wir
+                <p>Die Betreiber dieser Seiten nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Wir
                     behandeln Ihre personenbezogenen Daten vertraulich und entsprechend den gesetzlichen
-                    Datenschutzvorschriften sowie dieser Datenschutzerkl&auml;rung.</p>
+                    Datenschutzvorschriften sowie dieser Datenschutzerklärung.</p>
                 <p>Wenn Sie diese Website benutzen, werden verschiedene personenbezogene Daten erhoben.
-                    Personenbezogene Daten sind Daten, mit denen Sie pers&ouml;nlich identifiziert werden
-                    k&ouml;nnen. Die vorliegende Datenschutzerkl&auml;rung erl&auml;utert, welche Daten wir erheben
-                    und wof&uuml;r wir sie nutzen. Sie erl&auml;utert auch, wie und zu welchem Zweck das geschieht.
+                    Personenbezogene Daten sind Daten, mit denen Sie persönlich identifiziert werden
+                    können. Die vorliegende Datenschutzerklärung erläutert, welche Daten wir erheben
+                    und wofür wir sie nutzen. Sie erläutert auch, wie und zu welchem Zweck das geschieht.
                 </p>
-                <p>Wir weisen darauf hin, dass die Daten&uuml;bertragung im Internet (z.&nbsp;B. bei der
-                    Kommunikation per E-Mail) Sicherheitsl&uuml;cken aufweisen kann. Ein l&uuml;ckenloser Schutz der
-                    Daten vor dem Zugriff durch Dritte ist nicht m&ouml;glich.</p>
+                <p>Wir weisen darauf hin, dass die Datenübertragung im Internet (z. B. bei der
+                    Kommunikation per E-Mail) Sicherheitslücken aufweisen kann. Ein lückenloser Schutz der
+                    Daten vor dem Zugriff durch Dritte ist nicht möglich.</p>
                 <h3 class="my-2 text-lg font-semibold">Hinweis zur verantwortlichen Stelle</h3>
-                <p>Die verantwortliche Stelle f&uuml;r die Datenverarbeitung auf dieser Website ist:</p>
+                <p>Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:</p>
                 <div class="my-2">
                     <img src="{{ asset('images/impressum-contact-protected.png') }}" alt=" Information"
                         width="180" data-protected>
@@ -94,161 +94,161 @@
                 <div class="my-2">
                     <img src="{{ asset('images/impressum-mail-protected.png') }}" alt=" Information" width="200" data-protected>
                 </div>
-                <p>Verantwortliche Stelle ist die nat&uuml;rliche oder juristische Person, die allein oder gemeinsam
-                    mit anderen &uuml;ber die Zwecke und Mittel der Verarbeitung von personenbezogenen Daten
-                    (z.&nbsp;B. Namen, E-Mail-Adressen o. &Auml;.) entscheidet.</p>
+                <p>Verantwortliche Stelle ist die natürliche oder juristische Person, die allein oder gemeinsam
+                    mit anderen über die Zwecke und Mittel der Verarbeitung von personenbezogenen Daten
+                    (z. B. Namen, E-Mail-Adressen o. Ä.) entscheidet.</p>
 
                 <h3 class="my-2 text-lg font-semibold">Speicherdauer</h3>
-                <p>Soweit innerhalb dieser Datenschutzerkl&auml;rung keine speziellere Speicherdauer genannt wurde,
-                    verbleiben Ihre personenbezogenen Daten bei uns, bis der Zweck f&uuml;r die Datenverarbeitung
-                    entf&auml;llt. Wenn Sie ein berechtigtes L&ouml;schersuchen geltend machen oder eine
-                    Einwilligung zur Datenverarbeitung widerrufen, werden Ihre Daten gel&ouml;scht, sofern wir keine
-                    anderen rechtlich zul&auml;ssigen Gr&uuml;nde f&uuml;r die Speicherung Ihrer personenbezogenen
-                    Daten haben (z.&nbsp;B. steuer- oder handelsrechtliche Aufbewahrungsfristen); im letztgenannten
-                    Fall erfolgt die L&ouml;schung nach Fortfall dieser Gr&uuml;nde.</p>
+                <p>Soweit innerhalb dieser Datenschutzerklärung keine speziellere Speicherdauer genannt wurde,
+                    verbleiben Ihre personenbezogenen Daten bei uns, bis der Zweck für die Datenverarbeitung
+                    entfällt. Wenn Sie ein berechtigtes Löschersuchen geltend machen oder eine
+                    Einwilligung zur Datenverarbeitung widerrufen, werden Ihre Daten gelöscht, sofern wir keine
+                    anderen rechtlich zulässigen Gründe für die Speicherung Ihrer personenbezogenen
+                    Daten haben (z. B. steuer- oder handelsrechtliche Aufbewahrungsfristen); im letztgenannten
+                    Fall erfolgt die Löschung nach Fortfall dieser Gründe.</p>
                 <h3 class="my-2 text-lg font-semibold">Allgemeine Hinweise zu den Rechtsgrundlagen der
                     Datenverarbeitung auf dieser Website</h3>
                 <p>Sofern Sie in die Datenverarbeitung eingewilligt haben, verarbeiten wir Ihre personenbezogenen
                     Daten auf Grundlage von Art. 6 Abs. 1 lit. a DSGVO bzw. Art. 9 Abs. 2 lit. a DSGVO, sofern
                     besondere Datenkategorien nach Art. 9 Abs. 1 DSGVO verarbeitet werden. Im Falle einer
-                    ausdr&uuml;cklichen Einwilligung in die &Uuml;bertragung personenbezogener Daten in Drittstaaten
-                    erfolgt die Datenverarbeitung au&szlig;erdem auf Grundlage von Art. 49 Abs. 1 lit. a DSGVO.
+                    ausdrücklichen Einwilligung in die Übertragung personenbezogener Daten in Drittstaaten
+                    erfolgt die Datenverarbeitung außerdem auf Grundlage von Art. 49 Abs. 1 lit. a DSGVO.
                     Sofern Sie in die Speicherung von Cookies oder in den Zugriff auf Informationen in Ihr
-                    Endger&auml;t (z.&nbsp;B. via Device-Fingerprinting) eingewilligt haben, erfolgt die
-                    Datenverarbeitung zus&auml;tzlich auf Grundlage von &sect; 25 Abs. 1 TDDDG. Die Einwilligung ist
-                    jederzeit widerrufbar. Sind Ihre Daten zur Vertragserf&uuml;llung oder zur Durchf&uuml;hrung
-                    vorvertraglicher Ma&szlig;nahmen erforderlich, verarbeiten wir Ihre Daten auf Grundlage des Art.
-                    6 Abs. 1 lit. b DSGVO. Des Weiteren verarbeiten wir Ihre Daten, sofern diese zur Erf&uuml;llung
+                    Endgerät (z. B. via Device-Fingerprinting) eingewilligt haben, erfolgt die
+                    Datenverarbeitung zusätzlich auf Grundlage von § 25 Abs. 1 TDDDG. Die Einwilligung ist
+                    jederzeit widerrufbar. Sind Ihre Daten zur Vertragserfüllung oder zur Durchführung
+                    vorvertraglicher Maßnahmen erforderlich, verarbeiten wir Ihre Daten auf Grundlage des Art.
+                    6 Abs. 1 lit. b DSGVO. Des Weiteren verarbeiten wir Ihre Daten, sofern diese zur Erfüllung
                     einer rechtlichen Verpflichtung erforderlich sind auf Grundlage von Art. 6 Abs. 1 lit. c DSGVO.
                     Die Datenverarbeitung kann ferner auf Grundlage unseres berechtigten Interesses nach Art. 6 Abs.
-                    1 lit. f DSGVO erfolgen. &Uuml;ber die jeweils im Einzelfall einschl&auml;gigen Rechtsgrundlagen
-                    wird in den folgenden Abs&auml;tzen dieser Datenschutzerkl&auml;rung informiert.</p>
+                    1 lit. f DSGVO erfolgen. Über die jeweils im Einzelfall einschlägigen Rechtsgrundlagen
+                    wird in den folgenden Absätzen dieser Datenschutzerklärung informiert.</p>
                 <h3 class="my-2 text-lg font-semibold">Empfänger von personenbezogenen Daten</h3>
-                <p>Im Rahmen unserer Gesch&auml;ftst&auml;tigkeit arbeiten wir mit verschiedenen externen Stellen
-                    zusammen. Dabei ist teilweise auch eine &Uuml;bermittlung von personenbezogenen Daten an diese
+                <p>Im Rahmen unserer Geschäftstätigkeit arbeiten wir mit verschiedenen externen Stellen
+                    zusammen. Dabei ist teilweise auch eine Übermittlung von personenbezogenen Daten an diese
                     externen Stellen erforderlich. Wir geben personenbezogene Daten nur dann an externe Stellen
-                    weiter, wenn dies im Rahmen einer Vertragserf&uuml;llung erforderlich ist, wenn wir gesetzlich
-                    hierzu verpflichtet sind (z.&nbsp;B. Weitergabe von Daten an Steuerbeh&ouml;rden), wenn wir ein
+                    weiter, wenn dies im Rahmen einer Vertragserfüllung erforderlich ist, wenn wir gesetzlich
+                    hierzu verpflichtet sind (z. B. Weitergabe von Daten an Steuerbehörden), wenn wir ein
                     berechtigtes Interesse nach Art. 6 Abs. 1 lit. f DSGVO an der Weitergabe haben oder wenn eine
                     sonstige Rechtsgrundlage die Datenweitergabe erlaubt. Beim Einsatz von Auftragsverarbeitern
-                    geben wir personenbezogene Daten unserer Kunden nur auf Grundlage eines g&uuml;ltigen Vertrags
-                    &uuml;ber Auftragsverarbeitung weiter. Im Falle einer gemeinsamen Verarbeitung wird ein Vertrag
-                    &uuml;ber gemeinsame Verarbeitung geschlossen.</p>
+                    geben wir personenbezogene Daten unserer Kunden nur auf Grundlage eines gültigen Vertrags
+                    über Auftragsverarbeitung weiter. Im Falle einer gemeinsamen Verarbeitung wird ein Vertrag
+                    über gemeinsame Verarbeitung geschlossen.</p>
                 <h3 class="my-2 text-lg font-semibold">Widerruf Ihrer Einwilligung zur Datenverarbeitung</h3>
-                <p>Viele Datenverarbeitungsvorg&auml;nge sind nur mit Ihrer ausdr&uuml;cklichen Einwilligung
-                    m&ouml;glich. Sie k&ouml;nnen eine bereits erteilte Einwilligung jederzeit widerrufen. Die
-                    Rechtm&auml;&szlig;igkeit der bis zum Widerruf erfolgten Datenverarbeitung bleibt vom Widerruf
-                    unber&uuml;hrt.</p>
+                <p>Viele Datenverarbeitungsvorgänge sind nur mit Ihrer ausdrücklichen Einwilligung
+                    möglich. Sie können eine bereits erteilte Einwilligung jederzeit widerrufen. Die
+                    Rechtmäßigkeit der bis zum Widerruf erfolgten Datenverarbeitung bleibt vom Widerruf
+                    unberührt.</p>
                 <h3 class="my-2 text-lg font-semibold">Widerspruchsrecht gegen die Datenerhebung in besonderen
-                    F&auml;llen sowie gegen Direktwerbung
+                    Fällen sowie gegen Direktwerbung
                     (Art. 21 DSGVO)</h3>
                 <p>WENN DIE DATENVERARBEITUNG AUF GRUNDLAGE VON ART. 6 ABS. 1 LIT. E ODER F DSGVO ERFOLGT, HABEN SIE
-                    JEDERZEIT DAS RECHT, AUS GR&Uuml;NDEN, DIE SICH AUS IHRER BESONDEREN SITUATION ERGEBEN, GEGEN
-                    DIE VERARBEITUNG IHRER PERSONENBEZOGENEN DATEN WIDERSPRUCH EINZULEGEN; DIES GILT AUCH F&Uuml;R
-                    EIN AUF DIESE BESTIMMUNGEN GEST&Uuml;TZTES PROFILING. DIE JEWEILIGE RECHTSGRUNDLAGE, AUF DENEN
-                    EINE VERARBEITUNG BERUHT, ENTNEHMEN SIE DIESER DATENSCHUTZERKL&Auml;RUNG. WENN SIE WIDERSPRUCH
+                    JEDERZEIT DAS RECHT, AUS GRÜNDEN, DIE SICH AUS IHRER BESONDEREN SITUATION ERGEBEN, GEGEN
+                    DIE VERARBEITUNG IHRER PERSONENBEZOGENEN DATEN WIDERSPRUCH EINZULEGEN; DIES GILT AUCH FÜR
+                    EIN AUF DIESE BESTIMMUNGEN GESTÜTZTES PROFILING. DIE JEWEILIGE RECHTSGRUNDLAGE, AUF DENEN
+                    EINE VERARBEITUNG BERUHT, ENTNEHMEN SIE DIESER DATENSCHUTZERKLÄRUNG. WENN SIE WIDERSPRUCH
                     EINLEGEN, WERDEN WIR IHRE BETROFFENEN PERSONENBEZOGENEN DATEN NICHT MEHR VERARBEITEN, ES SEI
-                    DENN, WIR K&Ouml;NNEN ZWINGENDE SCHUTZW&Uuml;RDIGE GR&Uuml;NDE F&Uuml;R DIE VERARBEITUNG
-                    NACHWEISEN, DIE IHRE INTERESSEN, RECHTE UND FREIHEITEN &Uuml;BERWIEGEN ODER DIE VERARBEITUNG
-                    DIENT DER GELTENDMACHUNG, AUS&Uuml;BUNG ODER VERTEIDIGUNG VON RECHTSANSPR&Uuml;CHEN (WIDERSPRUCH
+                    DENN, WIR KÖNNEN ZWINGENDE SCHUTZWÜRDIGE GRÜNDE FÜR DIE VERARBEITUNG
+                    NACHWEISEN, DIE IHRE INTERESSEN, RECHTE UND FREIHEITEN ÜBERWIEGEN ODER DIE VERARBEITUNG
+                    DIENT DER GELTENDMACHUNG, AUSÜBUNG ODER VERTEIDIGUNG VON RECHTSANSPRÜCHEN (WIDERSPRUCH
                     NACH ART. 21 ABS. 1 DSGVO).</p>
                 <p>WERDEN IHRE PERSONENBEZOGENEN DATEN VERARBEITET, UM DIREKTWERBUNG ZU BETREIBEN, SO HABEN SIE DAS
                     RECHT, JEDERZEIT WIDERSPRUCH GEGEN DIE VERARBEITUNG SIE BETREFFENDER PERSONENBEZOGENER DATEN ZUM
-                    ZWECKE DERARTIGER WERBUNG EINZULEGEN; DIES GILT AUCH F&Uuml;R DAS PROFILING, SOWEIT ES MIT
+                    ZWECKE DERARTIGER WERBUNG EINZULEGEN; DIES GILT AUCH FÜR DAS PROFILING, SOWEIT ES MIT
                     SOLCHER DIREKTWERBUNG IN VERBINDUNG STEHT. WENN SIE WIDERSPRECHEN, WERDEN IHRE PERSONENBEZOGENEN
                     DATEN ANSCHLIESSEND NICHT MEHR ZUM ZWECKE DER DIREKTWERBUNG VERWENDET (WIDERSPRUCH NACH ART. 21
                     ABS. 2 DSGVO).</p>
-                <h3 class="my-2 text-lg font-semibold">Beschwerde&shy;recht bei der zust&auml;ndigen
-                    Aufsichts&shy;beh&ouml;rde</h3>
-                <p>Im Falle von Verst&ouml;&szlig;en gegen die DSGVO steht den Betroffenen ein Beschwerderecht bei
-                    einer Aufsichtsbeh&ouml;rde, insbesondere in dem Mitgliedstaat ihres gew&ouml;hnlichen
-                    Aufenthalts, ihres Arbeitsplatzes oder des Orts des mutma&szlig;lichen Versto&szlig;es zu. Das
+                <h3 class="my-2 text-lg font-semibold">Beschwerde­recht bei der zuständigen
+                    Aufsichts­behörde</h3>
+                <p>Im Falle von Verstößen gegen die DSGVO steht den Betroffenen ein Beschwerderecht bei
+                    einer Aufsichtsbehörde, insbesondere in dem Mitgliedstaat ihres gewöhnlichen
+                    Aufenthalts, ihres Arbeitsplatzes oder des Orts des mutmaßlichen Verstoßes zu. Das
                     Beschwerderecht besteht unbeschadet anderweitiger verwaltungsrechtlicher oder gerichtlicher
                     Rechtsbehelfe.</p>
-                <h3 class="my-2 text-lg font-semibold">Recht auf Daten&shy;&uuml;bertrag&shy;barkeit</h3>
-                <p>Sie haben das Recht, Daten, die wir auf Grundlage Ihrer Einwilligung oder in Erf&uuml;llung eines
-                    Vertrags automatisiert verarbeiten, an sich oder an einen Dritten in einem g&auml;ngigen,
-                    maschinenlesbaren Format aush&auml;ndigen zu lassen. Sofern Sie die direkte &Uuml;bertragung der
+                <h3 class="my-2 text-lg font-semibold">Recht auf Daten­übertrag­barkeit</h3>
+                <p>Sie haben das Recht, Daten, die wir auf Grundlage Ihrer Einwilligung oder in Erfüllung eines
+                    Vertrags automatisiert verarbeiten, an sich oder an einen Dritten in einem gängigen,
+                    maschinenlesbaren Format aushändigen zu lassen. Sofern Sie die direkte Übertragung der
                     Daten an einen anderen Verantwortlichen verlangen, erfolgt dies nur, soweit es technisch machbar
                     ist.</p>
-                <h3 class="my-2 text-lg font-semibold">Auskunft, Berichtigung und L&ouml;schung</h3>
+                <h3 class="my-2 text-lg font-semibold">Auskunft, Berichtigung und Löschung</h3>
                 <p>Sie haben im Rahmen der geltenden gesetzlichen Bestimmungen jederzeit das Recht auf
-                    unentgeltliche Auskunft &uuml;ber Ihre gespeicherten personenbezogenen Daten, deren Herkunft und
-                    Empf&auml;nger und den Zweck der Datenverarbeitung und ggf. ein Recht auf Berichtigung oder
-                    L&ouml;schung dieser Daten. Hierzu sowie zu weiteren Fragen zum Thema personenbezogene Daten
-                    k&ouml;nnen Sie sich jederzeit an uns wenden.</p>
-                <h3 class="my-2 text-lg font-semibold">Recht auf Einschr&auml;nkung der Verarbeitung</h3>
-                <p>Sie haben das Recht, die Einschr&auml;nkung der Verarbeitung Ihrer personenbezogenen Daten zu
-                    verlangen. Hierzu k&ouml;nnen Sie sich jederzeit an uns wenden. Das Recht auf Einschr&auml;nkung
-                    der Verarbeitung besteht in folgenden F&auml;llen:</p>
+                    unentgeltliche Auskunft über Ihre gespeicherten personenbezogenen Daten, deren Herkunft und
+                    Empfänger und den Zweck der Datenverarbeitung und ggf. ein Recht auf Berichtigung oder
+                    Löschung dieser Daten. Hierzu sowie zu weiteren Fragen zum Thema personenbezogene Daten
+                    können Sie sich jederzeit an uns wenden.</p>
+                <h3 class="my-2 text-lg font-semibold">Recht auf Einschränkung der Verarbeitung</h3>
+                <p>Sie haben das Recht, die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu
+                    verlangen. Hierzu können Sie sich jederzeit an uns wenden. Das Recht auf Einschränkung
+                    der Verarbeitung besteht in folgenden Fällen:</p>
                 <ul>
                     <li>Wenn Sie die Richtigkeit Ihrer bei uns gespeicherten personenbezogenen Daten bestreiten,
-                        ben&ouml;tigen wir in der Regel Zeit, um dies zu &uuml;berpr&uuml;fen. F&uuml;r die Dauer
-                        der Pr&uuml;fung haben Sie das Recht, die Einschr&auml;nkung der Verarbeitung Ihrer
+                        benötigen wir in der Regel Zeit, um dies zu überprüfen. Für die Dauer
+                        der Prüfung haben Sie das Recht, die Einschränkung der Verarbeitung Ihrer
                         personenbezogenen Daten zu verlangen.</li>
-                    <li>Wenn die Verarbeitung Ihrer personenbezogenen Daten unrechtm&auml;&szlig;ig
-                        geschah/geschieht, k&ouml;nnen Sie statt der L&ouml;schung die Einschr&auml;nkung der
+                    <li>Wenn die Verarbeitung Ihrer personenbezogenen Daten unrechtmäßig
+                        geschah/geschieht, können Sie statt der Löschung die Einschränkung der
                         Datenverarbeitung verlangen.</li>
-                    <li>Wenn wir Ihre personenbezogenen Daten nicht mehr ben&ouml;tigen, Sie sie jedoch zur
-                        Aus&uuml;bung, Verteidigung oder Geltendmachung von Rechtsanspr&uuml;chen ben&ouml;tigen,
-                        haben Sie das Recht, statt der L&ouml;schung die Einschr&auml;nkung der Verarbeitung Ihrer
+                    <li>Wenn wir Ihre personenbezogenen Daten nicht mehr benötigen, Sie sie jedoch zur
+                        Ausübung, Verteidigung oder Geltendmachung von Rechtsansprüchen benötigen,
+                        haben Sie das Recht, statt der Löschung die Einschränkung der Verarbeitung Ihrer
                         personenbezogenen Daten zu verlangen.</li>
                     <li>Wenn Sie einen Widerspruch nach Art. 21 Abs. 1 DSGVO eingelegt haben, muss eine
-                        Abw&auml;gung zwischen Ihren und unseren Interessen vorgenommen werden. Solange noch nicht
-                        feststeht, wessen Interessen &uuml;berwiegen, haben Sie das Recht, die Einschr&auml;nkung
+                        Abwägung zwischen Ihren und unseren Interessen vorgenommen werden. Solange noch nicht
+                        feststeht, wessen Interessen überwiegen, haben Sie das Recht, die Einschränkung
                         der Verarbeitung Ihrer personenbezogenen Daten zu verlangen.</li>
                 </ul>
-                <p>Wenn Sie die Verarbeitung Ihrer personenbezogenen Daten eingeschr&auml;nkt haben, d&uuml;rfen
-                    diese Daten &ndash; von ihrer Speicherung abgesehen &ndash; nur mit Ihrer Einwilligung oder zur
-                    Geltendmachung, Aus&uuml;bung oder Verteidigung von Rechtsanspr&uuml;chen oder zum Schutz der
-                    Rechte einer anderen nat&uuml;rlichen oder juristischen Person oder aus Gr&uuml;nden eines
-                    wichtigen &ouml;ffentlichen Interesses der Europ&auml;ischen Union oder eines Mitgliedstaats
+                <p>Wenn Sie die Verarbeitung Ihrer personenbezogenen Daten eingeschränkt haben, dürfen
+                    diese Daten – von ihrer Speicherung abgesehen – nur mit Ihrer Einwilligung oder zur
+                    Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen oder zum Schutz der
+                    Rechte einer anderen natürlichen oder juristischen Person oder aus Gründen eines
+                    wichtigen öffentlichen Interesses der Europäischen Union oder eines Mitgliedstaats
                     verarbeitet werden.</p>
-                <h3 class="my-2 text-lg font-semibold">SSL- bzw. TLS-Verschl&uuml;sselung</h3>
-                <p>Diese Seite nutzt aus Sicherheitsgr&uuml;nden und zum Schutz der &Uuml;bertragung vertraulicher
+                <h3 class="my-2 text-lg font-semibold">SSL- bzw. TLS-Verschlüsselung</h3>
+                <p>Diese Seite nutzt aus Sicherheitsgründen und zum Schutz der Übertragung vertraulicher
                     Inhalte, wie zum Beispiel Bestellungen oder Anfragen, die Sie an uns als Seitenbetreiber senden,
-                    eine SSL- bzw. TLS-Verschl&uuml;sselung. Eine verschl&uuml;sselte Verbindung erkennen Sie daran,
-                    dass die Adresszeile des Browsers von &bdquo;http://&ldquo; auf &bdquo;https://&ldquo; wechselt
+                    eine SSL- bzw. TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen Sie daran,
+                    dass die Adresszeile des Browsers von „http://“ auf „https://“ wechselt
                     und an dem Schloss-Symbol in Ihrer Browserzeile.</p>
-                <p>Wenn die SSL- bzw. TLS-Verschl&uuml;sselung aktiviert ist, k&ouml;nnen die Daten, die Sie an uns
-                    &uuml;bermitteln, nicht von Dritten mitgelesen werden.</p>
+                <p>Wenn die SSL- bzw. TLS-Verschlüsselung aktiviert ist, können die Daten, die Sie an uns
+                    übermitteln, nicht von Dritten mitgelesen werden.</p>
                 <h2 class="my-2 text-xl font-semibold">4. Datenerfassung auf dieser Website</h2>
                 <h3 class="my-2 text-lg font-semibold">Cookies</h3>
-                <p>Unsere Internetseiten verwenden so genannte &bdquo;Cookies&ldquo;. Cookies sind kleine
-                    Datenpakete und richten auf Ihrem Endger&auml;t keinen Schaden an. Sie werden entweder
-                    vor&uuml;bergehend f&uuml;r die Dauer einer Sitzung (Session-Cookies) oder dauerhaft (permanente
-                    Cookies) auf Ihrem Endger&auml;t gespeichert. Session-Cookies werden nach Ende Ihres Besuchs
-                    automatisch gel&ouml;scht. Permanente Cookies bleiben auf Ihrem Endger&auml;t gespeichert, bis
-                    Sie diese selbst l&ouml;schen oder eine automatische L&ouml;schung durch Ihren Webbrowser
+                <p>Unsere Internetseiten verwenden so genannte „Cookies“. Cookies sind kleine
+                    Datenpakete und richten auf Ihrem Endgerät keinen Schaden an. Sie werden entweder
+                    vorübergehend für die Dauer einer Sitzung (Session-Cookies) oder dauerhaft (permanente
+                    Cookies) auf Ihrem Endgerät gespeichert. Session-Cookies werden nach Ende Ihres Besuchs
+                    automatisch gelöscht. Permanente Cookies bleiben auf Ihrem Endgerät gespeichert, bis
+                    Sie diese selbst löschen oder eine automatische Löschung durch Ihren Webbrowser
                     erfolgt.</p>
-                <p>Cookies k&ouml;nnen von uns (First-Party-Cookies) oder von Drittunternehmen stammen (sog.
-                    Third-Party-Cookies). Third-Party-Cookies erm&ouml;glichen die Einbindung bestimmter
-                    Dienstleistungen von Drittunternehmen innerhalb von Webseiten (z.&nbsp;B. Cookies zur Abwicklung
+                <p>Cookies können von uns (First-Party-Cookies) oder von Drittunternehmen stammen (sog.
+                    Third-Party-Cookies). Third-Party-Cookies ermöglichen die Einbindung bestimmter
+                    Dienstleistungen von Drittunternehmen innerhalb von Webseiten (z. B. Cookies zur Abwicklung
                     von Zahlungsdienstleistungen).</p>
                 <p>Cookies haben verschiedene Funktionen. Zahlreiche Cookies sind technisch notwendig, da bestimmte
-                    Webseitenfunktionen ohne diese nicht funktionieren w&uuml;rden (z.&nbsp;B. die Warenkorbfunktion
-                    oder die Anzeige von Videos). Andere Cookies k&ouml;nnen zur Auswertung des Nutzerverhaltens
+                    Webseitenfunktionen ohne diese nicht funktionieren würden (z. B. die Warenkorbfunktion
+                    oder die Anzeige von Videos). Andere Cookies können zur Auswertung des Nutzerverhaltens
                     oder zu Werbezwecken verwendet werden.</p>
-                <p>Cookies, die zur Durchf&uuml;hrung des elektronischen Kommunikationsvorgangs, zur Bereitstellung
-                    bestimmter, von Ihnen erw&uuml;nschter Funktionen (z.&nbsp;B. f&uuml;r die Warenkorbfunktion)
-                    oder zur Optimierung der Website (z.&nbsp;B. Cookies zur Messung des Webpublikums) erforderlich
+                <p>Cookies, die zur Durchführung des elektronischen Kommunikationsvorgangs, zur Bereitstellung
+                    bestimmter, von Ihnen erwünschter Funktionen (z. B. für die Warenkorbfunktion)
+                    oder zur Optimierung der Website (z. B. Cookies zur Messung des Webpublikums) erforderlich
                     sind (notwendige Cookies), werden auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO gespeichert,
                     sofern keine andere Rechtsgrundlage angegeben wird. Der Websitebetreiber hat ein berechtigtes
                     Interesse an der Speicherung von notwendigen Cookies zur technisch fehlerfreien und optimierten
                     Bereitstellung seiner Dienste. Sofern eine Einwilligung zur Speicherung von Cookies und
                     vergleichbaren Wiedererkennungstechnologien abgefragt wurde, erfolgt die Verarbeitung
-                    ausschlie&szlig;lich auf Grundlage dieser Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und &sect; 25
+                    ausschließlich auf Grundlage dieser Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und § 25
                     Abs. 1 TDDDG); die Einwilligung ist jederzeit widerrufbar.</p>
-                <p>Sie k&ouml;nnen Ihren Browser so einstellen, dass Sie &uuml;ber das Setzen von Cookies informiert
-                    werden und Cookies nur im Einzelfall erlauben, die Annahme von Cookies f&uuml;r bestimmte
-                    F&auml;lle oder generell ausschlie&szlig;en sowie das automatische L&ouml;schen der Cookies beim
-                    Schlie&szlig;en des Browsers aktivieren. Bei der Deaktivierung von Cookies kann die
-                    Funktionalit&auml;t dieser Website eingeschr&auml;nkt sein.</p>
-                <p>Welche Cookies und Dienste auf dieser Website eingesetzt werden, k&ouml;nnen Sie dieser
-                    Datenschutzerkl&auml;rung entnehmen.</p>
+                <p>Sie können Ihren Browser so einstellen, dass Sie über das Setzen von Cookies informiert
+                    werden und Cookies nur im Einzelfall erlauben, die Annahme von Cookies für bestimmte
+                    Fälle oder generell ausschließen sowie das automatische Löschen der Cookies beim
+                    Schließen des Browsers aktivieren. Bei der Deaktivierung von Cookies kann die
+                    Funktionalität dieser Website eingeschränkt sein.</p>
+                <p>Welche Cookies und Dienste auf dieser Website eingesetzt werden, können Sie dieser
+                    Datenschutzerklärung entnehmen.</p>
                 <h3 class="my-2 text-lg font-semibold">Server-Log-Dateien</h3>
                 <p>Der Provider der Seiten erhebt und speichert automatisch Informationen in so genannten
-                    Server-Log-Dateien, die Ihr Browser automatisch an uns &uuml;bermittelt. Dies sind:</p>
+                    Server-Log-Dateien, die Ihr Browser automatisch an uns übermittelt. Dies sind:</p>
                 <ul class="list-disc pb-3 pl-6">
                     <li>Browsertyp und Browserversion</li>
                     <li>verwendetes Betriebssystem</li>
@@ -257,10 +257,10 @@
                     <li>Uhrzeit der Serveranfrage</li>
                     <li>IP-Adresse</li>
                 </ul>
-                <p>Eine Zusammenf&uuml;hrung dieser Daten mit anderen Datenquellen wird nicht vorgenommen.</p>
+                <p>Eine Zusammenführung dieser Daten mit anderen Datenquellen wird nicht vorgenommen.</p>
                 <p>Die Erfassung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Der
                     Websitebetreiber hat ein berechtigtes Interesse an der technisch fehlerfreien Darstellung und
-                    der Optimierung seiner Website &ndash; hierzu m&uuml;ssen die Server-Log-Files erfasst werden.
+                    der Optimierung seiner Website – hierzu müssen die Server-Log-Files erfasst werden.
                 </p>
                 <h2 class="my-2 text-xl font-semibold">Registrierung, Anmeldung und Nutzerkonto</h2>
                 <p>Nutzer können ein Nutzerkonto anlegen. Im Rahmen der Registrierung werden den Nutzern die
@@ -286,50 +286,50 @@
                         bei erfolgter Kündigung vor dem Vertragsende zu sichern. Wir sind berechtigt, sämtliche
                         während der Vertragsdauer gespeicherte Daten des Nutzers unwiederbringlich zu löschen.</li>
                 </ul>
-                <h3 class="my-2 text-lg font-semibold">Kommentar&shy;funktion auf dieser Website</h3>
-                <p>F&uuml;r die Kommentarfunktion auf dieser Seite werden neben Ihrem Kommentar auch Angaben zum
-                    Zeitpunkt der Erstellung des Kommentars, Ihre E-Mail-Adresse und der von Ihnen gew&auml;hlte
+                <h3 class="my-2 text-lg font-semibold">Kommentar­funktion auf dieser Website</h3>
+                <p>Für die Kommentarfunktion auf dieser Seite werden neben Ihrem Kommentar auch Angaben zum
+                    Zeitpunkt der Erstellung des Kommentars, Ihre E-Mail-Adresse und der von Ihnen gewählte
                     Nutzername gespeichert.</p>
                 <h4 class="my-2 text-base font-semibold">Speicherdauer der Kommentare</h4>
                 <p>Die Kommentare und die damit verbundenen Daten werden gespeichert und verbleiben auf dieser
-                    Website, bis der kommentierte Inhalt vollst&auml;ndig gel&ouml;scht wurde oder die Kommentare
-                    aus rechtlichen Gr&uuml;nden gel&ouml;scht werden m&uuml;ssen (z.&nbsp;B. beleidigende
+                    Website, bis der kommentierte Inhalt vollständig gelöscht wurde oder die Kommentare
+                    aus rechtlichen Gründen gelöscht werden müssen (z. B. beleidigende
                     Kommentare).</p>
                 <h4 class="my-2 text-base font-semibold">Rechtsgrundlage</h4>
                 <p>Die Speicherung der Kommentare erfolgt auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a
-                    DSGVO). Sie k&ouml;nnen eine von Ihnen erteilte Einwilligung jederzeit widerrufen. Dazu reicht
-                    eine formlose Mitteilung per E-Mail an uns. Die Rechtm&auml;&szlig;igkeit der bereits erfolgten
-                    Datenverarbeitungsvorg&auml;nge bleibt vom Widerruf unber&uuml;hrt.</p>
+                    DSGVO). Sie können eine von Ihnen erteilte Einwilligung jederzeit widerrufen. Dazu reicht
+                    eine formlose Mitteilung per E-Mail an uns. Die Rechtmäßigkeit der bereits erfolgten
+                    Datenverarbeitungsvorgänge bleibt vom Widerruf unberührt.</p>
                 <h2 class="my-2 text-xl font-semibold">5. Newsletter</h2>
-                <h3 class="my-2 text-lg font-semibold">Newsletter&shy;daten</h3>
-                <p>Wenn Sie den auf der Website angebotenen Newsletter beziehen m&ouml;chten, ben&ouml;tigen wir von
-                    Ihnen eine E-Mail-Adresse sowie Informationen, welche uns die &Uuml;berpr&uuml;fung gestatten,
+                <h3 class="my-2 text-lg font-semibold">Newsletter­daten</h3>
+                <p>Wenn Sie den auf der Website angebotenen Newsletter beziehen möchten, benötigen wir von
+                    Ihnen eine E-Mail-Adresse sowie Informationen, welche uns die Überprüfung gestatten,
                     dass Sie der Inhaber der angegebenen E-Mail-Adresse sind und mit dem Empfang des Newsletters
                     einverstanden sind. Weitere Daten werden nicht bzw. nur auf freiwilliger Basis erhoben. Diese
-                    Daten verwenden wir ausschlie&szlig;lich f&uuml;r den Versand der angeforderten Informationen
+                    Daten verwenden wir ausschließlich für den Versand der angeforderten Informationen
                     und geben diese nicht an Dritte weiter.</p>
                 <p>Die Verarbeitung der in das Newsletteranmeldeformular eingegebenen Daten erfolgt
-                    ausschlie&szlig;lich auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Die erteilte
+                    ausschließlich auf Grundlage Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Die erteilte
                     Einwilligung zur Speicherung der Daten, der E-Mail-Adresse sowie deren Nutzung zum Versand des
-                    Newsletters k&ouml;nnen Sie jederzeit widerrufen, etwa &uuml;ber den
-                    &bdquo;Austragen&ldquo;-Link im Newsletter. Die Rechtm&auml;&szlig;igkeit der bereits erfolgten
-                    Datenverarbeitungsvorg&auml;nge bleibt vom Widerruf unber&uuml;hrt.</p>
+                    Newsletters können Sie jederzeit widerrufen, etwa über den
+                    „Austragen“-Link im Newsletter. Die Rechtmäßigkeit der bereits erfolgten
+                    Datenverarbeitungsvorgänge bleibt vom Widerruf unberührt.</p>
                 <p>Die von Ihnen zum Zwecke des Newsletter-Bezugs bei uns hinterlegten Daten werden von uns bis zu
                     Ihrer Austragung aus dem Newsletter bei uns bzw. dem Newsletterdiensteanbieter gespeichert und
                     nach der Abbestellung des Newsletters oder nach Zweckfortfall aus der Newsletterverteilerliste
-                    gel&ouml;scht. Wir behalten uns vor, E-Mail-Adressen aus unserem Newsletterverteiler nach
+                    gelöscht. Wir behalten uns vor, E-Mail-Adressen aus unserem Newsletterverteiler nach
                     eigenem Ermessen im Rahmen unseres berechtigten Interesses nach Art. 6 Abs. 1 lit. f DSGVO zu
-                    l&ouml;schen oder zu sperren.</p>
-                <p>Daten, die zu anderen Zwecken bei uns gespeichert wurden, bleiben hiervon unber&uuml;hrt.</p>
+                    löschen oder zu sperren.</p>
+                <p>Daten, die zu anderen Zwecken bei uns gespeichert wurden, bleiben hiervon unberührt.</p>
                 <p>Nach Ihrer Austragung aus der Newsletterverteilerliste wird Ihre E-Mail-Adresse bei uns bzw. dem
                     Newsletterdiensteanbieter ggf. in einer Blacklist gespeichert, sofern dies zur Verhinderung
-                    k&uuml;nftiger Mailings erforderlich ist. Die Daten aus der Blacklist werden nur f&uuml;r diesen
-                    Zweck verwendet und nicht mit anderen Daten zusammengef&uuml;hrt. Dies dient sowohl Ihrem
+                    künftiger Mailings erforderlich ist. Die Daten aus der Blacklist werden nur für diesen
+                    Zweck verwendet und nicht mit anderen Daten zusammengeführt. Dies dient sowohl Ihrem
                     Interesse als auch unserem Interesse an der Einhaltung der gesetzlichen Vorgaben beim Versand
                     von Newslettern (berechtigtes Interesse im Sinne des Art. 6 Abs. 1 lit. f DSGVO). Die
-                    Speicherung in der Blacklist ist zeitlich nicht befristet. <strong>Sie k&ouml;nnen der
+                    Speicherung in der Blacklist ist zeitlich nicht befristet. <strong>Sie können der
                         Speicherung widersprechen, sofern Ihre Interessen unser berechtigtes Interesse
-                        &uuml;berwiegen.</strong></p>
+                        überwiegen.</strong></p>
 
                 <p>Quelle: <a class="font-medium text-c-primary underline underline-offset-4 hover:text-c-text"
                         href="https://www.e-recht24.de">e-recht24.de</a></p>
@@ -339,25 +339,22 @@
         <div class="mx-auto max-w-7xl px-4 py-2 sm:px-6 lg:px-8">
             <div class="app-surface overflow-hidden p-4 sm:p-6" id="privacy-policy">
                 <x-header2>Privacy policy</x-header2>
-                <p>1. data protection at a glance</p>
-                <p>
-                    General information</p>
-                <p>
+                <h2 class="my-2 text-xl font-semibold">1. Data protection at a glance</h2>
+                <h3 class="my-2 text-lg font-semibold">General information</h3>
                 <p>The following information provides a simple overview of what happens to your personal data when
                     you
                     visit this website. Personal data is any data that can be used to identify you personally. For
                     detailed information on the subject of data protection, please refer to our data protection
                     declaration listed below this text.</p>
 
-                <p>Data collection on this website</p>
-                <p>
-                    Who is responsible for data collection on this website?</p>
+                <h3 class="my-2 text-lg font-semibold">Data collection on this website</h3>
+                <h4 class="my-2 text-base font-semibold">Who is responsible for data collection on this website?</h4>
                 <p>
                     Data processing on this website is carried out by the website operator. You can find their
                     contact
                     details in the "Information on the controller" section of this privacy policy.</p>
 
-                <p>How do we collect your data?</p>
+                <h4 class="my-2 text-base font-semibold">How do we collect your data?</h4>
                 <p>
                     On the one hand, your data is collected when you provide it to us. This may, for example, be
                     data
@@ -368,13 +365,13 @@
                     page
                     view). This data is collected automatically as soon as you enter this website.</p>
 
-                <p>What do we use your data for?</p>
+                <h4 class="my-2 text-base font-semibold">What do we use your data for?</h4>
                 <p>
                     Some of the data is collected to ensure that the website is provided without errors. Other data
                     may
                     be used to analyse your user behaviour.</p>
 
-                <p>What rights do you have regarding your data?</p>
+                <h4 class="my-2 text-base font-semibold">What rights do you have regarding your data?</h4>
                 <p>
                     You have the right to receive information about the origin, recipient and purpose of your stored
                     personal data free of charge at any time. You also have the right to request the correction or
@@ -386,12 +383,12 @@
                 <p>You can contact us at any time regarding this and other questions on the subject of data
                     protection.</p>
 
-                <p>2. hosting</p>
+                <h2 class="my-2 text-xl font-semibold">2. Hosting</h2>
                 <p>
                     We host the content of our website with the following provider:
 
                 </p>
-                <p>External hosting</p>
+                <h3 class="my-2 text-lg font-semibold">External hosting</h3>
                 <p>
                     This website is hosted externally. The personal data collected on this website is stored on the
                     servers of the hoster(s). This may include IP addresses, contact requests, meta and
@@ -424,8 +421,7 @@
                     28217 Bremen, Germany</p>
                 <p>
                 </p>
-                <p>
-                    Order processing</p>
+                <h4 class="my-2 text-base font-semibold">Order processing</h4>
                 <p>
                     We have concluded an order processing contract (AVV) for the use of the above-mentioned service.
                     This is a contract prescribed by data protection law, which ensures that the personal data of
@@ -434,9 +430,8 @@
                     the
                     GDPR.</p>
 
-                <p>3 General notes and mandatory information</p>
-                <p>
-                    Data protection</p>
+                <h2 class="my-2 text-xl font-semibold">3. General notes and mandatory information</h2>
+                <h3 class="my-2 text-lg font-semibold">Data protection</h3>
                 <p>
                     The operators of this website take the protection of your personal data very seriously. We treat
                     your personal data confidentially and in accordance with the statutory data protection
@@ -452,7 +447,7 @@
                     email) may be subject to security vulnerabilities. Complete protection of data against access by
                     third parties is not possible.</p>
 
-                <p>Note on the responsible body</p>
+                <h3 class="my-2 text-lg font-semibold">Note on the responsible body</h3>
                 <p>
                     The party responsible for data processing on this website is</p>
                 <div class="my-2">
@@ -466,7 +461,7 @@
                 <p>The controller is the natural or legal person who alone or jointly with others determines the
                     purposes and means of the processing of personal data (e.g. names, email addresses, etc.).</p>
 
-                <p>Storage period</p>
+                <h3 class="my-2 text-lg font-semibold">Storage period</h3>
                 <p>
                     Unless a more specific storage period has been specified in this privacy policy, your personal
                     data
@@ -477,7 +472,8 @@
                     periods under tax or commercial law); in the latter case, deletion will take place after these
                     reasons no longer apply.</p>
 
-                <p>General information on the legal basis for data processing on this website</p>
+                <h3 class="my-2 text-lg font-semibold">General information on the legal basis for data processing on
+                    this website</h3>
                 <p>
                     If you have consented to data processing, we process your personal data on the basis of Art. 6
                     para.
@@ -502,7 +498,7 @@
                     the relevant legal bases in each individual case is provided in the following paragraphs of this
                     privacy policy.</p>
 
-                <p>Recipients of personal data</p>
+                <h3 class="my-2 text-lg font-semibold">Recipients of personal data</h3>
                 <p>
                     As part of our business activities, we work together with various external organisations. In
                     some
@@ -518,14 +514,15 @@
                     of a valid contract for order processing. In the case of joint processing, a joint processing
                     agreement is concluded.</p>
 
-                <p>Revocation of your consent to data processing</p>
+                <h3 class="my-2 text-lg font-semibold">Revocation of your consent to data processing</h3>
                 <p>
                     Many data processing operations are only possible with your express consent. You can revoke any
                     consent you have already given at any time. The legality of the data processing carried out
                     until
                     the revocation remains unaffected by the revocation.</p>
 
-                <p>Right to object to data collection in special cases and to direct advertising (Art. 21 GDPR)</p>
+                <h3 class="my-2 text-lg font-semibold">Right to object to data collection in special cases and to
+                    direct advertising (Art. 21 GDPR)</h3>
                 <p>
                     IF THE DATA PROCESSING IS BASED ON ART. 6 ABS. 1 LIT. E OR F GDPR, YOU HAVE THE RIGHT TO OBJECT
                     TO
@@ -547,7 +544,8 @@
                     MARKETING
                     (OBJECTION PURSUANT TO ART. 21 PARA. 2 GDPR).</p>
 
-                <p>Right to lodge a complaint with the competent supervisory authority</p>
+                <h3 class="my-2 text-lg font-semibold">Right to lodge a complaint with the competent supervisory
+                    authority</h3>
                 <p>
                     In the event of violations of the GDPR, data subjects have the right to lodge a complaint with a
                     supervisory authority, in particular in the Member State of their habitual residence, place of
@@ -556,7 +554,7 @@
                     other
                     administrative or judicial remedy.</p>
 
-                <p>Right to data portability</p>
+                <h3 class="my-2 text-lg font-semibold">Right to data portability</h3>
                 <p>
                     You have the right to have data that we process automatically on the basis of your consent or in
                     fulfilment of a contract handed over to you or to a third party in a commonly used,
@@ -565,7 +563,7 @@
                     take
                     place if it is technically feasible.</p>
 
-                <p>Information, rectification and erasure</p>
+                <h3 class="my-2 text-lg font-semibold">Information, rectification and erasure</h3>
                 <p>
                     Within the framework of the applicable legal provisions, you have the right at any time to free
                     information about your stored personal data, its origin and recipient and the purpose of the
@@ -574,31 +572,25 @@
                     at
                     any time regarding this and other questions on the subject of personal data.</p>
 
-                <p>Right to restriction of processing</p>
+                <h3 class="my-2 text-lg font-semibold">Right to restriction of processing</h3>
                 <p>
                     You have the right to request the restriction of the processing of your personal data. You can
                     contact us at any time to do this. The right to restriction of processing exists in the
-                    following
-                    cases:
-
-                    If you dispute the accuracy of your personal data stored by us, we generally need time to verify
-                    this. For the duration of the review, you have the right to request that the processing of your
-                    personal data be restricted.</p>
-                <p>
-                    If the processing of your personal data was/is unlawful, you can request the restriction of data
-                    processing instead of erasure.</p>
-                <p>
-                    If we no longer need your personal data, but you need it for the exercise, defence or assertion
-                    of
-                    legal claims, you have the right to request the restriction of the processing of your personal
-                    data
-                    instead of its erasure.</p>
-                <p>
-                    If you have lodged an objection in accordance with Art. 21 para. 1 GDPR, a balance must be
-                    struck
-                    between your interests and ours. As long as it has not yet been determined whose interests
-                    prevail,
-                    you have the right to request the restriction of the processing of your personal data.</p>
+                    following cases:</p>
+                <ul class="list-disc pb-3 pl-6">
+                    <li>If you dispute the accuracy of your personal data stored by us, we generally need time to
+                        verify this. For the duration of the review, you have the right to request that the
+                        processing of your personal data be restricted.</li>
+                    <li>If the processing of your personal data was/is unlawful, you can request the restriction of
+                        data processing instead of erasure.</li>
+                    <li>If we no longer need your personal data, but you need it for the exercise, defence or assertion
+                        of legal claims, you have the right to request the restriction of the processing of your
+                        personal data instead of its erasure.</li>
+                    <li>If you have lodged an objection in accordance with Art. 21 para. 1 GDPR, a balance must be
+                        struck between your interests and ours. As long as it has not yet been determined whose
+                        interests prevail, you have the right to request the restriction of the processing of your
+                        personal data.</li>
+                </ul>
                 <p>
                     If you have restricted the processing of your personal data, this data - apart from its storage
                     -
@@ -606,7 +598,7 @@
                     claims or for the protection of the rights of another natural or legal person or for reasons of
                     important public interest of the European Union or of a Member State.</p>
 
-                <p>SSL or TLS encryption</p>
+                <h3 class="my-2 text-lg font-semibold">SSL or TLS encryption</h3>
                 <p>
                     This site uses SSL or TLS encryption for security reasons and to protect the transmission of
                     confidential content, such as orders or enquiries that you send to us as the site operator. You
@@ -617,9 +609,8 @@
                 <p>If SSL or TLS encryption is activated, the data you transmit to us cannot be read by third
                     parties.</p>
 
-                <p>4. data collection on this website</p>
-                <p>
-                    Cookies</p>
+                <h2 class="my-2 text-xl font-semibold">4. Data collection on this website</h2>
+                <h3 class="my-2 text-lg font-semibold">Cookies</h3>
                 <p>
                     Our Internet pages use so-called "cookies". Cookies are small data packets and do not cause any
                     damage to your end device. They are stored on your device either temporarily for the duration of
@@ -660,23 +651,19 @@
 
                 <p>You can find out which cookies and services are used on this website in this privacy policy.</p>
 
-                <p>Server log files</p>
+                <h3 class="my-2 text-lg font-semibold">Server log files</h3>
                 <p>
                     The provider of the pages automatically collects and stores information in so-called server log
                     files, which your browser automatically transmits to us. These are
                 </p>
-                <p>
-                    Browser type and browser version</p>
-                <p>
-                    Operating system used</p>
-                <p>
-                    Referrer URL</p>
-                <p>
-                    Host name of the accessing computer</p>
-                <p>
-                    Time of the server enquiry</p>
-                <p>
-                    IP address</p>
+                <ul class="list-disc pb-3 pl-6">
+                    <li>Browser type and browser version</li>
+                    <li>Operating system used</li>
+                    <li>Referrer URL</li>
+                    <li>Host name of the accessing computer</li>
+                    <li>Time of the server enquiry</li>
+                    <li>IP address</li>
+                </ul>
                 <p>
                     This data is not merged with other data sources.</p>
 
@@ -685,7 +672,7 @@
                     the
                     server log files must be recorded for this purpose.</p>
 
-                <p>Registration, login and user account</p>
+                <h2 class="my-2 text-xl font-semibold">Registration, login and user account</h2>
                 <p>
                     Users can create a user account. As part of the registration process, users are provided with
                     the
@@ -706,44 +693,37 @@
                 <p>Users can be informed by email about processes that are relevant to their user account, such as
                     technical changes.</p>
 
-                <p>Further information:</p>
-                <p>
-
-                    Registration with pseudonyms: Users may use pseudonyms as usernames instead of real names.</p>
-                <p>
-                    Deletion of data after cancellation: If users have cancelled their user account, their data
-                    relating
-                    to the user account will be deleted, subject to legal permission, obligation or user consent.
-                </p>
-                <p>
-                    No obligation to retain data: It is the responsibility of users to back up their data before the
-                    end
-                    of the contract in the event of cancellation. We are authorised to irretrievably delete all user
-                    data stored during the term of the contract.</p>
-                <p>
-                    Comment function on this website</p>
+                <p class="my-2"><strong>Further information:</strong></p>
+                <ul class="list-disc pb-3 pl-6">
+                    <li>Registration with pseudonyms: Users may use pseudonyms as usernames instead of real names.</li>
+                    <li>Deletion of data after cancellation: If users have cancelled their user account, their data
+                        relating to the user account will be deleted, subject to legal permission, obligation or user consent.</li>
+                    <li>No obligation to retain data: It is the responsibility of users to back up their data before
+                        the end of the contract in the event of cancellation. We are authorised to irretrievably delete all user
+                        data stored during the term of the contract.</li>
+                </ul>
+                <h3 class="my-2 text-lg font-semibold">Comment function on this website</h3>
                 <p>
                     For the comment function on this site, in addition to your comment, details of the time the
                     comment
                     was created, your e-mail address and the user name you have chosen are also stored.</p>
 
-                <p>Storage duration of the comments</p>
+                <h4 class="my-2 text-base font-semibold">Storage duration of the comments</h4>
                 <p>
                     The comments and the associated data are stored and remain on this website until the content
                     commented on has been completely deleted or the comments have to be deleted for legal reasons
                     (e.g.
                     offensive comments).</p>
 
-                <p>Legal basis</p>
+                <h4 class="my-2 text-base font-semibold">Legal basis</h4>
                 <p>
                     Comments are stored on the basis of your consent (Art. 6 para. 1 lit. a GDPR). You can revoke
                     your
                     consent at any time. All you need to do is send us an informal email. The legality of the data
                     processing operations already carried out remains unaffected by the revocation.</p>
 
-                <p>5. newsletter</p>
-                <p>
-                    Newsletter data</p>
+                <h2 class="my-2 text-xl font-semibold">5. Newsletter</h2>
+                <h3 class="my-2 text-lg font-semibold">Newsletter data</h3>
                 <p>
                     If you would like to receive the newsletter offered on the website, we require an e-mail address
                     from you as well as information that allows us to verify that you are the owner of the e-mail
