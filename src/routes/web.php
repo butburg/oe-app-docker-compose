@@ -13,8 +13,8 @@ Route::get('/', [PostController::class, 'gallery'])
     ->name('dashboard');
 
 Route::view('/about', 'about')->name('about');
-Route::view('/impressum', 'impressum', ['privacyOnly' => false])->name('impressum');
-Route::view('/privacy-policy', 'impressum', ['privacyOnly' => true])->name('privacy-policy');
+Route::view('/impressum', 'impressum')->name('impressum');
+Route::view('/privacy-policy', 'privacy-policy')->name('privacy-policy');
 
 // Link from the mail after an email change in the profile, works without being logged in
 Route::get('/profile/email/confirm/{user}/{hash}', [ProfileController::class, 'showEmailChange'])
