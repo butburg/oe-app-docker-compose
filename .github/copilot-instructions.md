@@ -12,6 +12,7 @@ This repository contains **Oh Eweedy** (Weedy Gallery), a collaborative image ga
 - **PHP / Laravel 11**: Strict types where appropriate, Form Requests for validation, resource controllers, and clean separation of concerns.
 - **Docker Usage**: Run artisan and composer commands via docker-compose when interacting with containers:
   `docker-compose run --rm artisan <command>`
+- **Local Development & Preview**: Read the root `README.md` before starting the app or frontend. First verify Docker Compose is reachable (`docker-compose ps` or `docker compose ps`). If Docker/the daemon is unavailable (for example, Docker Desktop WSL integration is disabled), stop and tell the user before trying another approach; do not fall back to host `php artisan serve` or offer an unverified URL. When available, follow the README: `docker-compose up -d --build app`; install npm dependencies with `docker-compose run --rm npm install` if needed; start Vite with `docker-compose run --rm --service-ports npm run dev`. Preview at `http://localhost` (nginx :80; Vite HMR :5173). Run tests with `docker-compose run --rm artisan test`.
 - **Host Memory Constraints**: The production PHP host has strict memory limits. Heavy image processing (especially resizing 10MB+ images) must be offloaded client-side or tightly constrained in memory.
 - **Image Pipeline**: Pre-upload preview and client-side compression before uploading to server.
 

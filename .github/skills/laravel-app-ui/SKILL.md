@@ -23,5 +23,5 @@ user-invocable: true
 2. Make the smallest app-only change; validate that slice immediately before continuing.
 3. Check nav/title alignment, icon centers, wrapping, focus, image natural/rendered ratios, and measured contrast.
 4. Browser widths: 320, 375, 640, 768, 900, 1024, 1280, 1440; test both sides of breakpoints.
-5. Reload and screenshot the actual app (`:8000`), not only the concept (`:8765`). Vite HMR = `:5173`.
+5. Before previewing, read root `README.md` and verify Docker Compose is reachable. If unavailable (e.g. Docker Desktop WSL integration disabled), stop and tell the user; do not use host `php artisan serve` as a fallback. Follow the README startup steps; preview the actual app at `http://localhost` (nginx :80), with Vite HMR on :5173—not only the concept (`:8765`).
 6. Keep existing user changes; do not commit unless asked. State exactly what was tested and what remains.
