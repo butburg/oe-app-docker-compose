@@ -37,11 +37,7 @@ resources\views\layouts\app.blade.php view --}}
                     {{-- the short warning stays visible, the details open on click --}}
                     <details class="group mb-4 rounded-md border border-c-line bg-c-surface-raised text-sm text-c-muted">
                         <summary class="flex cursor-pointer list-none items-start gap-3 p-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-c-primary sm:px-4 [&::-webkit-details-marker]:hidden">
-                            <svg class="mt-[2px] h-4 w-4 flex-shrink-0" aria-hidden="true"
-                                xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
-                                <path
-                                    d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5ZM9.5 4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3ZM12 15H8a1 1 0 0 1 0-2h1v-3H8a1 1 0 0 1 0-2h2a1 1 0 0 1 1 1v4h1a1 1 0 0 1 0 2Z" />
-                            </svg>
+                            <x-icons.information class="mt-[2px] h-4 w-4 flex-shrink-0" />
                             <span class="flex-1">
                                 🔒 <span class="font-semibold text-c-text">Once published, your post cannot be edited.</span>
                                 Think carefully before you publish!
