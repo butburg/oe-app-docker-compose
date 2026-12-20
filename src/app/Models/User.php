@@ -48,11 +48,11 @@ class User extends Authenticatable implements MustVerifyEmail {
     public const NOTIFICATION_SETTINGS = [
         'notify_comments' => [
             'label' => 'Comments on my images',
-            'description' => 'When someone comments on one of your images.',
+            'description' => 'You will receive an email when someone else comments on one of your images.',
         ],
         'notify_new_images' => [
             'label' => 'New images',
-            'description' => 'When other users publish new images.',
+            'description' => 'You will receive an email when other users publish new images.',
         ],
     ];
 

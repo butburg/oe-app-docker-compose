@@ -360,9 +360,12 @@ class MailBundleTest extends TestCase
     {
         $this->actingAs($this->anna)->get(route('profile.edit'))
             ->assertSee('Mail notifications')
+            ->assertSee('Choose which email notifications you want to receive. When there are updates, we send them together in one email about once an hour.')
             ->assertSee('Comments on my images')
+            ->assertSee('You will receive an email when someone else comments on one of your images.')
             ->assertSee('New images')
-            ->assertSee('at most one mail per 60 minutes');
+            ->assertSee('You will receive an email when other users publish new images.')
+            ->assertDontSee('Important announcements from the admins always arrive.');
 
         $this->actingAs($this->anna)->patch(route('profile.notifications.update'), ['notify_comments' => '0', 'notify_new_images' => '1'])
             ->assertRedirect(route('profile.edit') . '#notifications');
