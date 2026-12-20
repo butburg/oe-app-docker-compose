@@ -15,7 +15,7 @@
 
             <!-- Email Address -->
             <div class="mt-4">
-                <x-input-label for="email" :value="'Email (only for login)'" />
+                <x-input-label for="email" :value="'Email'" />
                 <x-text-input class="mt-1 block w-full" id="email" name="email" type="email" :value="old('email')"
                     required autocomplete="email" />
                 <x-input-error class="mt-2" :messages="$errors->get('email')" />
