@@ -17,8 +17,6 @@
                         width="200" data-protected>
                 </div>
 
-                <p>Quelle: <a class="font-medium text-c-primary underline underline-offset-4 hover:text-c-text"
-                        href="https://www.e-recht24.de">e-recht24.de</a></p>
             </div>
         </div>
     </div>
