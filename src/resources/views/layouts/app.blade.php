@@ -73,13 +73,7 @@
                     </a>
                 </div>
 
-                <nav class="flex flex-wrap items-center justify-center gap-x-3 gap-y-2" aria-label="Footer">
-                    <a class="font-medium text-c-primary underline underline-offset-4 hover:text-c-accent"
-                        href="{{ route('about') }}">About this site</a>
-                    <span class="text-c-quiet" aria-hidden="true">·</span>
-                    <a class="font-medium text-c-primary underline underline-offset-4 hover:text-c-accent"
-                        href="{{ route('impressum') }}">Impressum & Datenschutz</a>
-                </nav>
+                <x-footer-links />
 
                 <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-3 text-xs text-c-quiet">
                     {{-- the tilting smiley is the signature of the site, keep it --}}

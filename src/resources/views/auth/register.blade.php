@@ -73,7 +73,7 @@
                     class="h-4 w-4 rounded border-c-line bg-c-surface-raised accent-c-primary focus:ring-2 focus:ring-c-primary"
                     id="privacy_policy" name="privacy_policy" type="checkbox" value="1">
                 <label class="ms-2 text-sm font-medium text-c-text" for="privacy_policy">I agree
-                    with the <a class="text-c-accent hover:underline" href="{{ route('impressum') }}">privacy
+                    with the <a class="text-c-accent hover:underline" href="{{ route('privacy-policy') }}">privacy
                         policy</a>.</label>
             </div>
 

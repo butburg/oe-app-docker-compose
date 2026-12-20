@@ -1,29 +1,33 @@
 <x-app-layout>
+    @php($privacyOnly = $privacyOnly ?? false)
     <x-slot name="header">
-        <x-header2>Impressum und Datenschutz</x-header2>
+        <x-header2>{{ $privacyOnly ? 'Privacy policy' : 'Impressum' }}</x-header2>
     </x-slot>
 
     <div class="py-6">
-        <div class="mx-auto max-w-7xl px-4 py-2 sm:px-6 lg:px-8">
-            <div class="app-surface overflow-hidden p-4 sm:p-6">
-                <x-header2>Impressum</x-header2>
-                <div class="my-2">
-                    <img src="{{ asset('images/impressum-contact-protected.png') }}" alt=" Information" width="180" data-protected>
-                </div>
+        @unless ($privacyOnly)
+            <div class="mx-auto max-w-7xl px-4 py-2 sm:px-6 lg:px-8">
+                <div class="app-surface overflow-hidden p-4 sm:p-6">
+                    <x-header2>Impressum</x-header2>
+                    <div class="my-2">
+                        <img src="{{ asset('images/impressum-contact-protected.png') }}" alt=" Information" width="180" data-protected>
+                    </div>
 
-                <x-header2>Kontakt</x-header2>
-                <div class="my-2">
-                    <img src="{{ asset('images/impressum-mail-protected.png') }}" alt="Mail Contact Information"
-                        width="200" data-protected>
-                </div>
+                    <x-header2>Kontakt</x-header2>
+                    <div class="my-2">
+                        <img src="{{ asset('images/impressum-mail-protected.png') }}" alt="Mail Contact Information"
+                            width="200" data-protected>
+                    </div>
 
-                <p>Quelle: <a class="font-medium text-c-primary underline underline-offset-4 hover:text-c-text"
-                        href="https://www.e-recht24.de">e-recht24.de</a></p>
+                    <p>Quelle: <a class="font-medium text-c-primary underline underline-offset-4 hover:text-c-text"
+                            href="https://www.e-recht24.de">e-recht24.de</a></p>
+                </div>
             </div>
-        </div>
+        @endunless
 
-        <div class="mx-auto max-w-7xl px-4 py-2 sm:px-6 lg:px-8">
-            <div class="app-surface overflow-hidden p-4 sm:p-6">
+        @if ($privacyOnly)
+            <div class="mx-auto max-w-7xl px-4 py-2 sm:px-6 lg:px-8">
+                <div class="app-surface overflow-hidden p-4 sm:p-6">
                 <p><a class="underline hover:no-underline" href="#privacy-policy">(English version below)</a></p>
                 <x-header2>Datenschutz&shy;erkl&auml;rung</x-header2>
                 <h2 class="my-2 text-xl font-semibold">1. Datenschutz auf einen Blick</h2>
@@ -354,8 +358,8 @@
             </div>
         </div>
 
-        <div class="mx-auto max-w-7xl px-4 py-2 sm:px-6 lg:px-8">
-            <div class="app-surface overflow-hidden p-4 sm:p-6" id="privacy-policy">
+            <div class="mx-auto max-w-7xl px-4 py-2 sm:px-6 lg:px-8">
+                <div class="app-surface overflow-hidden p-4 sm:p-6" id="privacy-policy">
                 <x-header2>Privacy policy</x-header2>
                 <p>1. data protection at a glance</p>
                 <p>
@@ -807,7 +811,8 @@
                     our legitimate interest.</p>
                 <p>Source: <a class="font-medium text-c-primary underline underline-offset-4 hover:text-c-text"
                         href="https://www.e-recht24.de">e-recht24.de</a></p>
+                </div>
             </div>
-        </div>
+        @endif
     </div>
 </x-app-layout>
